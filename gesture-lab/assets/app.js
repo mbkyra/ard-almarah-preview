@@ -8,10 +8,12 @@
   <ellipse cx="79" cy="40" rx="8" ry="12" fill="#aab7cc"/>
   <circle cx="50" cy="42" r="27" fill="#a4b1c6"/>
   <path d="M54 54 q-10 18 -4 27 q7 8 16 0" fill="none" stroke="#a4b1c6" stroke-width="12" stroke-linecap="round"/>
-  <circle cx="40" cy="38" r="5" fill="#1c2434"/>
-  <circle cx="60" cy="38" r="5" fill="#1c2434"/>
-  <circle cx="41.6" cy="36.4" r="1.7" fill="#ffffff"/>
-  <circle cx="61.6" cy="36.4" r="1.7" fill="#ffffff"/>
+  <g class="eyes">
+    <circle cx="40" cy="38" r="5" fill="#1c2434"/>
+    <circle cx="60" cy="38" r="5" fill="#1c2434"/>
+    <circle cx="41.6" cy="36.4" r="1.7" fill="#ffffff"/>
+    <circle cx="61.6" cy="36.4" r="1.7" fill="#ffffff"/>
+  </g>
 `),r=t(`
   <g fill="#d97b28">
     <circle cx="50" cy="12" r="11"/><circle cx="76" cy="20" r="11"/><circle cx="90" cy="42" r="11"/>
@@ -23,10 +25,12 @@
   <circle cx="30" cy="30" r="8" fill="#e8a94a"/>
   <circle cx="70" cy="30" r="8" fill="#e8a94a"/>
   <ellipse cx="50" cy="62" rx="15" ry="11" fill="#ffe3b0"/>
-  <circle cx="41" cy="46" r="5" fill="#1c2434"/>
-  <circle cx="59" cy="46" r="5" fill="#1c2434"/>
-  <circle cx="42.6" cy="44.4" r="1.7" fill="#ffffff"/>
-  <circle cx="60.6" cy="44.4" r="1.7" fill="#ffffff"/>
+  <g class="eyes">
+    <circle cx="41" cy="46" r="5" fill="#1c2434"/>
+    <circle cx="59" cy="46" r="5" fill="#1c2434"/>
+    <circle cx="42.6" cy="44.4" r="1.7" fill="#ffffff"/>
+    <circle cx="60.6" cy="44.4" r="1.7" fill="#ffffff"/>
+  </g>
   <path d="M50 56 l-6 5 h12 z" fill="#8a5220"/>
   <path d="M50 61 v3 M50 64 q-6 5 -10 0 M50 64 q6 5 10 0" fill="none" stroke="#8a5220" stroke-width="2.4" stroke-linecap="round"/>
 `),i=t(`
@@ -36,10 +40,12 @@
   <ellipse cx="63" cy="24" rx="3.6" ry="15" fill="#f0b7c8"/>
   <ellipse cx="50" cy="70" rx="30" ry="25" fill="#f7f9fd"/>
   <circle cx="50" cy="50" r="26" fill="#ffffff"/>
-  <circle cx="40" cy="47" r="5" fill="#1c2434"/>
-  <circle cx="60" cy="47" r="5" fill="#1c2434"/>
-  <circle cx="41.6" cy="45.4" r="1.7" fill="#ffffff"/>
-  <circle cx="61.6" cy="45.4" r="1.7" fill="#ffffff"/>
+  <g class="eyes">
+    <circle cx="40" cy="47" r="5" fill="#1c2434"/>
+    <circle cx="60" cy="47" r="5" fill="#1c2434"/>
+    <circle cx="41.6" cy="45.4" r="1.7" fill="#ffffff"/>
+    <circle cx="61.6" cy="45.4" r="1.7" fill="#ffffff"/>
+  </g>
   <path d="M50 56 l-4.5 4.5 h9 z" fill="#f0a8bd"/>
   <path d="M50 61 v3 M50 64 q-6 5 -11 0 M50 64 q6 5 11 0" fill="none" stroke="#b9c1d1" stroke-width="2.4" stroke-linecap="round"/>
 `),a=t(`
@@ -51,7 +57,17 @@
   <circle cx="41" cy="46" r="3.6" fill="#8a5a12"/>
   <circle cx="59" cy="46" r="3.6" fill="#8a5a12"/>
   <path d="M40 58 q10 10 20 0" fill="none" stroke="#8a5a12" stroke-width="3.4" stroke-linecap="round"/>
-`),o=t(`<path d="M50 6 l12 28 30 3 -23 20 7 30 -26 -16 -26 16 7 -30 -23 -20 30 -3 z" fill="#ffe08a"/>`,`star`),s=[n,r,i];function c(e){e.innerHTML=`
+`),o=t(`<path d="M50 6 l12 28 30 3 -23 20 7 30 -26 -16 -26 16 7 -30 -23 -20 30 -3 z" fill="#ffe08a"/>`,`star`);t(`
+  <ellipse cx="48" cy="66" rx="32" ry="26" fill="#f6d34a"/>
+  <ellipse cx="34" cy="66" rx="13" ry="10" fill="#e8bf35"/>
+  <circle cx="62" cy="40" r="22" fill="#ffdf62"/>
+  <path d="M82 40 q16 4 0 12 q-8 4 -12 -2 z" fill="#f08a24"/>
+  <g class="eyes">
+    <circle cx="66" cy="34" r="4.6" fill="#1c2434"/>
+    <circle cx="67.4" cy="32.6" r="1.6" fill="#ffffff"/>
+  </g>
+  <path d="M20 84 q10 8 22 4" fill="none" stroke="#e8bf35" stroke-width="5" stroke-linecap="round"/>
+`);var s=[n,r,i];function c(e){e.innerHTML=`
     <div class="sun">${a}</div>
     <div class="animals-wrap">
       <div class="animals">
