@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1020" />
+    <title>أرض المرح — تجربة الحركة</title>
+    <script type="module" crossorigin src="./assets/app.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index.css">
+  </head>
+  <body>
+    <div id="lab">
+      <video id="cam" playsinline muted autoplay></video>
+      <canvas id="overlay"></canvas>
+      <div id="scene" class="scene is-hidden"></div>
+
+      <div id="hud" class="hud" hidden>
+        <span class="badge" data-gesture>الإشارة: —</span>
+        <span class="badge" data-pose>الجسم: —</span>
+        <span class="badge" data-fps>—</span>
+      </div>
+
+      <div id="gate" class="gate">
+        <h1 class="gate-title">أرض المرح</h1>
+        <p class="gate-sub">تجربة: كاميرا التلفون بتحرّك الحيوانات</p>
+        <button id="start" class="big-button" type="button">يلّا نلعب</button>
+        <p class="gate-note">بدها إنترنت أول مرة (الموديل بينزّل مرة وحدة)، وسماح كاميرا.</p>
+        <button id="demo" class="link-button" type="button">عرض بدون كاميرا</button>
+      </div>
+
+      <div id="guide" class="guide" hidden>
+        <h2 class="guide-title">وجّه التلفون</h2>
+        <ul class="guide-list">
+          <li>خلّي الطفل يبين كامل: الراس، الإيدين، والرجلين.</li>
+          <li>التلفون بالعرض (أفقي)، على مستوى صدر الطفل أو وطى شوي.</li>
+          <li>بعّد التلفون ٢ إلى ٣ أمتار، وخلّي الضو قدّام الطفل.</li>
+        </ul>
+        <div class="chips">
+          <span class="chip" data-chip-hands>الإيدين</span>
+          <span class="chip" data-chip-legs>الرجلين</span>
+          <span class="chip" data-chip-body>الراس والجسم</span>
+        </div>
+        <button id="play" class="big-button" type="button">بلّش</button>
+      </div>
+
+      <div id="error" class="error" hidden>
+        <h2 class="error-title" data-error-title>ما فتحت الكاميرا</h2>
+        <p class="error-body" data-error-body></p>
+        <button id="retry" class="big-button" type="button">جرّب مرة تانية</button>
+        <button id="error-demo" class="link-button" type="button">عرض بدون كاميرا</button>
+      </div>
+
+      <div id="loading" class="loading" hidden><span data-loading>عم بحمّل…</span></div>
+    </div>
+  </body>
+</html>
